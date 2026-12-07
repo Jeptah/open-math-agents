@@ -1,5 +1,5 @@
 import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H3_R1_H1_R1_H1_R1_H2_R1_H2_R2_H2_R1
--- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.lean by @eltociear
+-- Same statement as Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1, whose proof this is, retargeted by scripts/dup_steps.py.
 
 -- Credit: @eltociear
 -- The sum of all unitary divisors of n is ∏ (1 + p^e) over prime powers p^e ∥ n (unitary divisors
